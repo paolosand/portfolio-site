@@ -118,7 +118,7 @@
       "category": "creative",
       "featured": true,
       "links": {
-        "github": null,
+        "github": "https://github.com/paolosand/ascii_drone",
         "demo": "https://paolosand.github.io/ascii_drone/",
         "demoLabel": "try it"
       }

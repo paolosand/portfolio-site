@@ -74,6 +74,7 @@ Shipped (v0.7.0, live on the Chrome Web Store; macOS only). Open any YouTube vid
 ## ASCII Drone Synth — Gesture-Controlled Web Synthesizer
 **Technologies:** Tone.js, Three.js (WebGL + GLSL), MediaPipe Hands, vanilla JS
 **Live demo:** https://paolosand.github.io/ascii_drone/
+**GitHub:** https://github.com/paolosand/ascii_drone (public)
 
 Browser-based gestural instrument for live performance and songwriting. No keyboard, no mouse.
 
