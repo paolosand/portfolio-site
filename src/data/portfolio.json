@@ -27,24 +27,14 @@
       "company": "Nuts and Bolts AI",
       "role": "Software Engineer",
       "dates": "Jun 2025 — Jul 2026",
-      "highlights": [
-        "Full-stack and QA engineer on a creator-commerce platform that grew to 12,700+ accounts in 7 weeks; proposed and ran its first security audit (18 findings, 2 critical).",
-        "Built the news-to-article AI pipeline for a legal-marketing platform; owned 56% of the production Python backend.",
-        "Wrote an 870-line back-testing harness that makes a non-deterministic AI news pipeline reproducible.",
-        "Sole engineer on an executive coaching platform for a global outplacement firm (~200 users, 99.4% of 1,389 commits).",
-        "Lead front-end and platform engineer on a 12,000-user career-transition platform; led the redesign and closed a class of authorization weaknesses.",
-        "Lead frontend on a Figma-to-code redesign of a social watch-party platform; sole engineer on its Gemini AI companion.",
-        "Built the human-in-the-loop content review pipeline behind an affiliate merchandise storefront.",
-        "Built every project with Claude Code as the primary development environment."
-      ],
       "bullets": [
-        "Full-stack and QA engineer on a live creator-commerce platform that grew from zero to 12,700+ accounts in the seven weeks he was on it. Proposed and ran the platform's first full-stack security audit — 18 verified findings including two critical payment-integrity issues — built the gated CI/CD database-migration pipeline now used for every production release, and shipped the onboarding flow end-to-end. Next.js 16, React 19, FastAPI, Supabase, Stripe.",
-        "Built the end-to-end AI content pipeline for a legal-marketing platform — news ingestion across a curated source allow-list, LLM relevance ranking, multi-agent topic suggestion, and cited long-form generation — owning 56% of the production Python backend and merging 26 of 30 pull requests across five repositories. Flask, CrewAI, OpenAI, Perplexity, Supabase, React.",
-        "Authored an 870-line historical back-testing harness that replays a non-deterministic news pipeline day-by-day via a simulated-date parameter and measures day-over-day article overlap — creating reproducible, quantitative QA for an AI system that previously produced one unrepeatable sample per day.",
-        "Sole engineer on an executive coaching platform for a global outplacement firm — 99.4% of 1,389 commits across nine months. 124 API routes, a 21-table Postgres schema with 68 migrations and 99 row-level-security policies, three role-scoped portals, and a deep calendar-OAuth scheduling integration. Next.js 15, Supabase, serverless PDF/DOCX reporting. ~200 users.",
-        "Lead front-end and platform engineer on that firm's 12,000-user career-transition platform. Led the redesign across all 18 product sections and authored the design system; found and closed a class of authorization weaknesses across the API surface, replacing per-route checks with a guard that fails safe by default; built the repository's first CI gate. Next.js 16, Payload CMS, PostgreSQL, Fly.io.",
-        "Lead frontend engineer on a 7-week Figma-to-code redesign of a live social watch-party platform — a full visual redesign shipped into a legacy React/Redux monorepo with an Electron desktop counterpart, without a rewrite — and sole engineer on its real-time AI companion, a Gemini agent built as middleware in the app's own state layer that comments on video at exact timestamps in party chat, with no backend access.",
-        "Built the human-in-the-loop content review pipeline gating every publish on an affiliate merchandise storefront for a national consumer brand — data model, admin queue APIs, reviewer tooling, and access control at the public API boundary — plus the transactional email system and six schema migrations against live user data. React 18 + Vite, Node serverless, Supabase. Delivered and handed off for client rollout.",
+        "Full-stack and QA engineer on a creator-commerce platform that grew to 12,700+ accounts in 7 weeks; ran its first security audit (18 findings, 2 critical) and built the CI/CD database-migration pipeline.",
+        "Built the end-to-end AI content pipeline for a legal-marketing platform; owned 56% of the production Python backend (26 of 30 pull requests across five repositories).",
+        "Wrote an 870-line back-testing harness that makes a non-deterministic AI news pipeline reproducible.",
+        "Sole engineer on an executive coaching platform for a global outplacement firm: 99.4% of 1,389 commits, 124 API routes, ~200 users.",
+        "Lead front-end and platform engineer on a 12,000-user career-transition platform; led the redesign and closed a class of authorization weaknesses.",
+        "Lead frontend engineer on a 7-week Figma-to-code redesign of a live social watch-party platform; sole engineer on its real-time Gemini AI companion.",
+        "Built the human-in-the-loop content review pipeline behind an affiliate merchandise storefront.",
         "Built every project with Claude Code as the primary development environment."
       ]
     },
@@ -52,29 +42,19 @@
       "company": "Stratpoint Technologies",
       "role": "AI Engineer · Rapid Prototyping Unit",
       "dates": "Jul 2023 — Jul 2024",
-      "highlights": [
+      "bullets": [
         "ML screening tasks (predictive modeling, computer-vision feature matching, >95% accuracy) that secured a major client research partnership.",
         "Built a research-paper chat assistant with Gemini, LangChain and ReAct, connected to Semantic Scholar.",
-        "Set ML best practices through code reviews and docs as the team grew from 4 to 13 engineers."
-      ],
-      "bullets": [
-        "Completed ML screening tasks that secured a major client research partnership — predictive modeling and computer-vision feature-matching pipelines, >95% model accuracy. Python, scikit-learn, OpenCV, AWS SageMaker.",
-        "Built a research-paper chat assistant with Gemini API + LangChain + ReAct framework, connected to Semantic Scholar for paper retrieval. Deployed to Hugging Face Spaces.",
-        "Established ML best practices through code reviews and documentation as team scaled from 4 to 13 engineers."
+        "Set ML best practices through code reviews and documentation as the team grew from 4 to 13 engineers."
       ]
     },
     {
       "company": "Kodexa",
       "role": "Associate Product Manager",
       "dates": "Jun 2022 — Mar 2023",
-      "highlights": [
-        "Built a Java Snowflake connector adapted from the existing S3 and Azure connectors.",
-        "Trained ~150 invoice vendor formats for an OCR document parser.",
-        "Built Superset dashboards that gave the largest client visibility into model training."
-      ],
       "bullets": [
         "Built a Java Snowflake connector adapted from the existing S3 and Azure connectors.",
-        "Trained ~150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts.",
+        "Trained ~150 invoice vendor formats for an OCR document parser.",
         "Built Apache Superset dashboards that gave the largest client visibility into document-parsing model training."
       ]
     }
