@@ -558,6 +558,14 @@ button {
   font-weight: 700;
 }
 .pc-header .cat.creative { background: var(--c-pink); color: var(--paper); }
+.pc-header-tags { display: inline-flex; gap: 6px; align-items: center; }
+.pc-header .status {
+  display: inline-block;
+  padding: 1px 7px;
+  border: 1.5px solid var(--c-lemon);
+  color: var(--c-lemon);
+  font-weight: 700;
+}
 
 .pc-ascii-frame {
   font-size: 10px;

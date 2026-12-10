@@ -35,8 +35,11 @@ function ProjectCard({ p, idx, onOpen }) {
       )}
       <div className="pc-header">
         <span className="id-tag">#{String(idx + 1).padStart(2, '0')} · {p.id}</span>
-        <span className={`cat ${p.category === 'creative' ? 'creative' : ''}`}>
-          {p.category === 'creative' ? 'creative' : 'ml / ai'}
+        <span className="pc-header-tags">
+          {p.status && <span className="status">{p.status}</span>}
+          <span className={`cat ${p.category === 'creative' ? 'creative' : ''}`}>
+            {p.category === 'creative' ? 'creative' : 'ml / ai'}
+          </span>
         </span>
       </div>
       <pre className="ascii pc-ascii-frame">{PROJECT_ART[p.id]}</pre>

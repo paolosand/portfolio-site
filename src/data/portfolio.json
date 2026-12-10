@@ -84,6 +84,7 @@
   "projects": [
     {
       "id": "chuloopa",
+      "status": "watch",
       "title": "CHULOOPA",
       "subtitle": "Real-time AI drum looper · MFA Thesis",
       "description": "Three-process live performance system: ChucK handles audio/MIDI/ChuGL visuals, Python runs a 4.8M-param Transformer variation engine (GPTBarPair decoder, trained on 12,085 bar pairs), and a spice detector analyzes live audio energy every 500ms to select variations in real time. Personalized KNN beatbox classifier (MFCC-13 → kick/snare/hi-hat) sends MIDI to Ableton via IAC Driver.",
@@ -98,6 +99,7 @@
     },
     {
       "id": "tabit",
+      "status": "install",
       "title": "tabIt",
       "subtitle": "Play-along chords from any song's audio",
       "description": "Open any YouTube video, click Get chords, and tabIt detects the chords, key, and scales from the audio itself — then follows along karaoke-style under the player. A local Python helper runs the BTC transformer chord model with librosa beat tracking and Essentia key detection, and emits a chart JSON that both a Chrome extension (live on the Chrome Web Store) and a React web app render. Scores 0.79 majmin on 11 hand-labeled Beatles songs; low-confidence chords are softened, never hidden.",
@@ -108,6 +110,7 @@
     },
     {
       "id": "ascii-drone",
+      "status": "try it",
       "title": "ASCII Drone Synth",
       "subtitle": "Gesture-controlled web synthesizer",
       "description": "Browser-based gestural instrument driven by MediaPipe hand tracking at 30fps. Four-voice major chord (8 oscillators, triangle/sawtooth crossfade) with filter → chorus → stereo widener → reverb. WebGL ASCII rendering via THREE.InstancedMesh + custom GLSL shaders — each character is a GPU instance updated every frame from live webcam data.",
@@ -122,6 +125,7 @@
     },
     {
       "id": "hai",
+      "status": "watch",
       "title": "HAI · Head as Interface",
       "subtitle": "Wearable gestural instrument",
       "description": "Two HC-SR04 ultrasonic sensors (one per ear) on Arduino → serial to Max/MSP. Left sensor controls lowpass filter cutoff; right sensor controls playback speed and pitch. DSP logic in a dedicated Max/MSP abstraction with FM synthesis patch for extended sound design.",
@@ -136,6 +140,7 @@
     },
     {
       "id": "parallel-paths",
+      "status": "listen",
       "title": "Parallel Paths",
       "subtitle": "AI × music art installation · CalArts 2024",
       "description": "Debut album exhibited alongside Inbetweens — an album made in 2 weeks using Gemini for co-writing and Suno for co-production. Rule: AI provides bones, artist finalizes phrasing and adds elements. Exhibited as a listening installation at CalArts. Explores responsible AI in creative practice.",
