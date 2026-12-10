@@ -28,11 +28,6 @@ function ProjectCard({ p, idx, onOpen }) {
       tabIndex={openable ? 0 : undefined}
       aria-label={openable ? `open ${p.title} case study` : undefined}
     >
-      {p.featured && (
-        <div className="pc-stamp">
-          <span className={`stamp ${p.category === 'creative' ? '' : 'blue'}`}>★ featured</span>
-        </div>
-      )}
       <div className="pc-header">
         <span className="id-tag">#{String(idx + 1).padStart(2, '0')} · {p.id}</span>
         <span className="pc-header-tags">
