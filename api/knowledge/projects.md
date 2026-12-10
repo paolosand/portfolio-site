@@ -141,6 +141,6 @@ The project asks: what does responsible, artist-driven AI look like in a creativ
 
 - **ASCII Drone Synth** — runs instantly in the browser (webcam hand tracking, no install): https://paolosand.github.io/ascii_drone/
 - **tabIt** — install from the Chrome Web Store (macOS only; a one-line installer sets up the local helper): https://chromewebstore.google.com/detail/kapdioliloodbbjhomdipnmaiedieinn. A demo video is in its case study on the portfolio.
-- **CHULOOPA** — not runnable in a browser (it needs ChucK, Ableton and a Python engine on a local machine). Watch the full system demo in its case study on the portfolio; code and paper are linked there.
+- **CHULOOPA** — can be installed from GitHub, but it takes some setup today: the official ChucK 1.5.x+ installer (with ChuGL), Python 3.10 or 3.11 in a virtual environment, macOS Input Monitoring and Microphone permissions for the sample recorder, and a MIDI controller with a CC 74 knob plus a microphone (a DAW such as Ableton via the IAC Driver is how the drum hits are heard). It is not a browser demo. The quickest way to see it is the full system demo video in its case study on the portfolio; the README walks through setup: https://github.com/paolosand/CHULOOPA
 - **HAI · Head as Interface** — hardware piece; watch the video: https://www.youtube.com/watch?v=rxaJTSi7KDY
 - **Parallel Paths** — listen to the album: https://soundcloud.com/paolosand/sets/inbetweens
