@@ -102,7 +102,7 @@ User: "i do appsec too — what was the actual privesc bug on the career platfor
 ]`;
 
 export function buildSystemPrompt(projectIds = [], workIds = []) {
-  const projectList = projectIds.length > 0 ? projectIds.join(', ') : 'chuloopa, ascii-drone, hai, parallel-paths, video-analysis';
+  const projectList = projectIds.length > 0 ? projectIds.join(', ') : 'chuloopa, ascii-drone, hai, parallel-paths';
   const workList = workIds.length > 0 ? workIds.join(', ') : 'nuts-and-bolts-ai, stratpoint, kodexa';
   return `${BASE_SYSTEM_PROMPT}
 
