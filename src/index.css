@@ -716,6 +716,42 @@ button {
   color: var(--c-mint);
 }
 
+/* Work-history highlights: one-line summary, click for the full bullet */
+.tl-hl {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  align-items: baseline;
+  justify-content: space-between;
+  cursor: pointer;
+  line-height: 1.55;
+}
+.tl-hl:hover .tl-hl-text { text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+.tl-hl:focus-visible { outline: 2px solid var(--c-blue); outline-offset: 2px; }
+.tl-hl-more {
+  flex: none;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.tl-highlights li.is-open::before { content: "↓"; }
+@media (max-width: 600px) {
+  .tl-hl-more { display: none; }
+}
+.tl-detail {
+  margin: 6px 0 4px;
+  padding: 8px 12px;
+  background: var(--paper-2);
+  border: 1.5px dashed var(--ink-faint);
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
 /* ===================================================================
    CONTACT
    =================================================================== */

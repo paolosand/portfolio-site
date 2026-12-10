@@ -1,5 +1,42 @@
+import { useState } from 'react';
 import portfolioData from '../data/portfolio.json';
 import './Experience.css';
+
+function Highlights({ id, highlights, bullets }) {
+  const [open, setOpen] = useState(() => new Set());
+  const toggle = (i) =>
+    setOpen((prev) => {
+      const next = new Set(prev);
+      next.has(i) ? next.delete(i) : next.add(i);
+      return next;
+    });
+
+  return (
+    <ul className="tl-bullets tl-highlights">
+      {highlights.map((h, i) => {
+        const isOpen = open.has(i);
+        const panelId = `${id}-detail-${i}`;
+        return (
+          <li key={i} className={isOpen ? 'is-open' : undefined}>
+            <button
+              type="button"
+              className="tl-hl"
+              aria-expanded={isOpen}
+              aria-controls={panelId}
+              onClick={() => toggle(i)}
+            >
+              <span className="tl-hl-text">{h}</span>
+              <span className="tl-hl-more" aria-hidden="true">{isOpen ? 'less −' : 'more +'}</span>
+            </button>
+            {isOpen && (
+              <p className="tl-detail" id={panelId}>{bullets[i]}</p>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
 
 export default function Experience() {
   const { experience, education } = portfolioData;
@@ -20,9 +57,17 @@ export default function Experience() {
                 </h3>
                 <span className="when">{e.dates}</span>
               </div>
-              <ul className="tl-bullets">
-                {e.bullets.map((b, i) => <li key={i}>{b}</li>)}
-              </ul>
+              {e.highlights ? (
+                <Highlights
+                  id={e.company.toLowerCase().replace(/[^a-z0-9]+/g, '-')}
+                  highlights={e.highlights}
+                  bullets={e.bullets}
+                />
+              ) : (
+                <ul className="tl-bullets">
+                  {e.bullets.map((b, i) => <li key={i}>{b}</li>)}
+                </ul>
+              )}
             </div>
           ))}
         </div>
