@@ -25,13 +25,6 @@ a loop's greatest strength is also its main constraint: once recorded, it never 
 
 chuloopa (chuck-based loop operator for performance audio) is the answer: a voice-controlled drum looper that listens to the room and varies the loop in response.`,
         },
-        {
-          type: 'image',
-          src: '/work/chuloopa-active.png',
-          fullSrc: '/work/chuloopa-active.png',
-          alt: "CHULOOPA's live ChuGL interface: a glowing yellow icosahedron pulsing on the beat, with an ECHO/VAR header, a STATE: Var 2/5 readout, and a GTR | VOX indicator — polyhedron shape and color encode the current variation state",
-          caption: 'the live chugl view — polyhedron and color track the variation state',
-        },
       ],
     },
     {
