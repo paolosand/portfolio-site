@@ -13,8 +13,7 @@ export default {
       shape: 'poster',
       media: {
         type: 'video',
-        src: '/work/tabit-demo.mp4',
-        poster: '/work/tabit-demo-poster.jpg',
+        videoId: 'IlwDmLb8KxE',
         caption: 'the extension on youtube — click "♪ get chords", watch it fetch, find chords, build the chart, then follow along',
       },
       blocks: [
