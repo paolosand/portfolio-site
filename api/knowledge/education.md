@@ -33,5 +33,5 @@ GitHub: https://github.com/paolosand/Violence-Detector-with-Aggressor-Identifica
 **Coursework:**
 Data structures, algorithms, networks, AI algorithms, software engineering, circuits, data engineering (ETL, EDA), discrete mathematics. Core languages: Python (primary), C/C++ (dynamic programming coursework).
 
-**Part-time work during final semester:**
-Associate Product Manager at Kodexa (June 2022 to March 2023, part-time) — built a Snowflake connector in Java, trained invoice OCR models, and built Apache Superset dashboards. See work experience.
+**Work during final semester:**
+Associate Product Manager at Kodexa (June 2022 to March 2023) — built a Snowflake connector in Java, trained invoice OCR models, and built Apache Superset dashboards. See work experience.
