@@ -25,7 +25,7 @@
   "experience": [
     {
       "company": "Nuts and Bolts AI",
-      "role": "Software Engineer Consultant",
+      "role": "Software Engineer",
       "dates": "Jun 2025 — Jul 2026",
       "bullets": [
         "Full-stack and QA engineer on a live creator-commerce platform that grew from zero to 12,700+ accounts in the seven weeks he was on it. Proposed and ran the platform's first full-stack security audit — 18 verified findings including two critical payment-integrity issues — built the gated CI/CD database-migration pipeline now used for every production release, and shipped the onboarding flow end-to-end. Next.js 16, React 19, FastAPI, Supabase, Stripe.",
@@ -129,7 +129,8 @@
       "featured": true,
       "links": {
         "github": null,
-        "demo": "https://www.youtube.com/watch?v=rxaJTSi7KDY"
+        "demo": "https://www.youtube.com/watch?v=rxaJTSi7KDY",
+        "demoLabel": "watch"
       }
     },
     {
@@ -142,7 +143,8 @@
       "featured": false,
       "links": {
         "github": null,
-        "demo": "https://soundcloud.com/paolosand/sets/inbetweens"
+        "demo": "https://soundcloud.com/paolosand/sets/inbetweens",
+        "demoLabel": "listen"
       }
     },
     {
