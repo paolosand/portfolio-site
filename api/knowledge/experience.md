@@ -388,11 +388,11 @@ Team grew from 4 to 13 engineers during tenure. Established ML best practices th
 ---
 
 ## Kodexa
-**Associate Product Manager (worked more as a Software Engineer in practice)**
-**~2022 – 2023 · part-time while finishing BS at University of the Philippines**
+**Associate Product Manager**
+**June 2022 to March 2023 (~10 months) · part-time, remote from Manila, while finishing the last semester of the BS at University of the Philippines**
 
 Kodexa focused on transforming unstructured data (receipts, meter readings, invoices) into structured data.
 
 - Built a Snowflake data connector in Java, referencing existing S3 and Azure connectors
-- Trained approximately 150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts (project involved several thousand vendor invoice formats total)
-- Built Apache Superset dashboards to visualize invoice training progress for a large enterprise client — critical for maintaining client transparency on a multi-thousand-vendor project
+- Trained approximately 150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts (the training set spanned thousands of invoices across 150+ vendor formats)
+- Built Apache Superset dashboards to visualize invoice training progress giving the largest client visibility into document-parsing model training
