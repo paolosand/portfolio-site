@@ -135,3 +135,11 @@ Two albums shown side by side:
 Rule set: Gemini handles co-writing, Suno handles co-production. AI provides bones (melody, structure, chords); Paolo finalizes phrasing, adds elements, shapes the final work.
 
 The project asks: what does responsible, artist-driven AI look like in a creative context?
+
+## What a visitor can try (quick guide)
+
+- **ASCII Drone Synth** — runs instantly in the browser (webcam hand tracking, no install): https://paolosand.github.io/ascii_drone/
+- **tabIt** — install from the Chrome Web Store (macOS only; a one-line installer sets up the local helper): https://chromewebstore.google.com/detail/kapdioliloodbbjhomdipnmaiedieinn. A demo video is in its case study on the portfolio.
+- **CHULOOPA** — not runnable in a browser (it needs ChucK, Ableton and a Python engine on a local machine). Watch the full system demo in its case study on the portfolio; code and paper are linked there.
+- **HAI · Head as Interface** — hardware piece; watch the video: https://www.youtube.com/watch?v=rxaJTSi7KDY
+- **Parallel Paths** — listen to the album: https://soundcloud.com/paolosand/sets/inbetweens
