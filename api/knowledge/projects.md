@@ -42,33 +42,32 @@ MFA thesis project. Real-time intelligent drum looper for live performance by be
 ---
 
 ## tabIt — Play-Along Chords from Any Song's Audio
-**Technologies:** Python 3.11 (Demucs, crema, CREPE, librosa, Essentia, PyTorch), FastAPI, React 19 + TypeScript, Vite, Chrome Extension (Manifest V3), uv + static ffmpeg (one-line installer)
+**Technologies:** Python 3.11 (BTC chord transformer on PyTorch, librosa, Essentia, yt-dlp, FFmpeg), FastAPI, React 19 + TypeScript, Vite, Chrome Extension (Manifest V3), uv + static ffmpeg (one-line installer), Supabase (opt-in feedback)
 **GitHub:** https://github.com/paolosand/tabIt
+**Chrome Web Store:** https://chromewebstore.google.com/detail/kapdioliloodbbjhomdipnmaiedieinn
 
-In active development. Turns any song — a YouTube URL or an audio file — into a synced, play-along guitar chord sheet: it detects the chords, key, and suggested scales from the audio itself and follows along karaoke-style as the music plays, including embedded right under the YouTube video via a Chrome extension. Built to cover songs that have no tab anywhere (unreleased songs, live versions, friends' demos, your own recordings), because it reads the audio instead of a transcription database.
+Shipped (v0.7.0, live on the Chrome Web Store; macOS only). Open any YouTube video, click "♪ Get chords" under the player, and tabIt detects the chords, key, and suggested scales from the audio itself, then follows along karaoke-style as the music plays. Built to cover songs that have no tab anywhere (unreleased songs, live versions, friends' demos, your own recordings), because it reads the audio instead of a transcription database. A web app (React) is the second renderer and the way to analyze a local audio file.
 
-**Architecture (three layers sharing one contract — the chart JSON):**
-1. MIR engine (Python) — audio → chords + key + scales + beat grid → chart JSON. Complete.
-2. Web app (FastAPI + React) — paste a URL or drop a file → YouTube player + synced chord sheet. Complete.
-3. Chrome extension (MV3) — the same sheet overlaid as a beat ribbon below the player on youtube.com. Complete.
-The web app and the extension are both just renderers of the same chart JSON.
+**Architecture (the chart JSON is the contract):**
+1. Engine (Python) — audio → chords + key + scales + beat grid + meter → chart JSON.
+2. Helper (FastAPI, disk cache, job queue) — runs on the user's own Mac as a launchd login service, managed with the `tabit` CLI (status / logs / update / uninstall).
+3. Chrome extension (MV3) — a beat ribbon injected under the YouTube player. The React web app renders the same chart JSON.
 
-**MIR pipeline:**
-- Demucs source separation (GPU) splits the track into stems.
-- crema chord model runs on the drums-removed harmonic mix.
-- CREPE pitch tracker follows the isolated bass stem; the two are reconciled to emit slash-chord inversions like A/C# (most tools skip these).
-- librosa handles beats and tempo; Essentia handles key detection.
-- Post-processing assembles the chart JSON; every repeat of a song is served instantly from a disk cache.
+**Engine:**
+- Chords come from BTC, the Bi-directional Transformer for Chord Recognition (Park et al., ISMIR 2019), reading the original mix. Its code is vendored; the pretrained weights are downloaded at first use and the authors state no licence for them, so tabIt is non-commercial.
+- librosa handles beats and tempo; Essentia handles key detection; post-processing snaps chords to the beat grid, lowers confidence for chords outside the detected key, simplifies low-confidence exotic chords, and infers the meter from where chord changes land so the ribbon has real bar lines.
+- Engine history: v0.3.x ran Demucs source separation + crema (harmonic mix) + CREPE (bass stem) to produce slash chords like A/C#, at the cost of a ~2 GB install. In v0.4.0 Paolo replaced it with BTC alone: the install dropped to ~0.95 GB and accuracy rose on the same benchmark (0.75 → 0.79 majmin). The trade-off: there are no slash chords anymore. The old pipeline is still installable via the v0.3.1 tag.
+
+**Measured accuracy:** on 11 hand-labeled Isophonics Beatles songs, scored with mir_eval against the live YouTube pipeline, the shipped engine scores 0.79 majmin, 0.74 with sevenths (per-song majmin from 0.48 on A Hard Day's Night to 0.90 on Eleanor Rigby). Paolo is upfront that it's one artist and era — a directional signal, not a promise.
 
 **Local-first backend (a key design decision):**
-- The Chrome extension talks to a backend that runs on the user's OWN machine (localhost:28224), not a cloud server. It installs with a one-line curl command as a background login service (managed via `tabit status` / `logs` / `restart`).
-- Why local-first beats cloud here: no shared-server congestion (each user's requests run on their own hardware, often faster); YouTube blocks/throttles downloads from data-center IPs, but a residential machine pulls clean; full use of local hardware — Apple-Silicon GPU for separation and detection stages running in parallel with models kept warm.
-- The tradeoff (install friction) is mitigated by a one-line installer (provisions Python 3.11 via uv, a static ffmpeg, and model weights) and a graceful "helper is off" state in the extension that recovers on its own once the service is back.
+- The extension talks to a backend that runs on the user's OWN machine (127.0.0.1:28224), not a cloud server. It installs with a one-line curl command as a background login service.
+- Why local-first beats cloud here: no shared-server congestion (each user's requests run on their own hardware); YouTube blocks/throttles downloads from data-center IPs, but a residential machine pulls clean; it uses local hardware and keeps model weights warm; and it's private and free to run — no accounts, no tracking, analysis stays on the Mac.
+- The tradeoff (install friction) is mitigated by a one-line installer (provisions Python 3.11 via uv, a static ffmpeg, and the model weights) and a guided "helper is off" state in the extension that recovers on its own once the service is back. The helper accepts loopback requests only, with a guard against DNS rebinding and cross-site writes.
 
-**Honest confidence:**
-- Chord detection is imperfect (state of the art is ~72% on 7th chords; human experts agree only ~54% on complex ones). Low-confidence chords are shown visibly softer with a dotted underline — never hidden or faked. Any chord can be clicked to correct it; edits persist locally.
+**Honest confidence:** chord detection is imperfect (state of the art is ~72% on 7th chords; human experts agree only ~54% on complex ones). Chords the model is unsure about, or that fall outside the detected key, render visibly softer — never hidden or faked. In the web app a chord can be clicked to correct it; edits persist locally.
 
-**Practice features & robustness:** key/tempo/scale chips, one-tap transpose, karaoke-style lookahead (the next chord is flagged before it arrives), and auto-scroll. The extension is ad-aware (pauses with the ad) and SPA-navigation safe. A real-song chord-accuracy benchmark harness (mir_eval scorer) tracks quality. Cold analysis is ~36s of compute for a 3.5-minute song on Apple Silicon (plus download), a few minutes on CPU-only machines; the bar shows each pipeline step live (download → separation → chords) while it runs.
+**Practice features & feedback loop:** key/tempo/scale chips, one-tap transpose, karaoke-style lookahead (the next chord is flagged before it arrives), auto-scroll; the extension is ad-aware (pauses with the ad) and SPA-navigation safe. Two optional features send data to the developer: a "Report bad transcription" button and an off-by-default "Help improve tabIt" setting (stored in Supabase; audio, YouTube account details and browsing history are never sent). A new song takes about a minute to analyze; repeats are instant from the disk cache. Next on the roadmap: a signed menubar app so installing needs no Terminal.
 
 ---
 

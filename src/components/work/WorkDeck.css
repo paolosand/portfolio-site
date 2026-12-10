@@ -245,6 +245,8 @@
 
 .poster-note-media { margin: 4px 0 20px; }
 .poster-note-media .wm-video { width: 100%; margin: 0; }
+/* the demo is near-square (604x720): cap its height so the note fits a laptop viewport */
+.poster-note-media .wm-video video { width: auto; max-width: 100%; max-height: 46vh; margin: 0 auto; }
 .poster-note-media .wm-video video,
 .poster-note-media .wm-video iframe { box-shadow: 4px 4px 0 var(--ink); }
 .poster-note-media figcaption { text-align: left; }
