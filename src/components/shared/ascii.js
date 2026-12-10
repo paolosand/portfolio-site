@@ -13,11 +13,11 @@ export const PROJECT_ART = {
   │ Am   F    C    G⋯    │
   │  key C · 120 · ▔now  │
   └─  audio → chords → ♪ ┘`,
-  'video-analysis': `  ┌─[ stream ]───────────┐
-  │ ▓▓▓▓░░░░ frame 0421  │
-  │  [ obj ] [ obj ]     │
-  │   └─tag   └─tag      │
-  └─ gemini · concurrent ─┘`,
+  'video-analysis': `  ┌─[ signals ]──────────┐
+  │ transcript  [###...] │
+  │ metadata    [######] │
+  │ frames      [......] │
+  └─ gemini → prompt B ──┘`,
   hai: `  ┌─[ IMU ]──────────────┐
   │   o─┐                │
   │     │ pitch ▁▃▅▇     │
