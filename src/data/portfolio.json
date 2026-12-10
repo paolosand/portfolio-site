@@ -147,19 +147,6 @@
         "demo": "https://soundcloud.com/paolosand/sets/inbetweens",
         "demoLabel": "listen"
       }
-    },
-    {
-      "id": "video-analysis",
-      "title": "Multi-Modal Video Analysis",
-      "subtitle": "Degradation-tolerant Gemini pipeline",
-      "description": "The video-understanding layer behind a real-time AI watch-along companion, built at Nuts and Bolts AI. Gemini handles video analysis, a scraping service pulls transcripts, and a metadata API supplies the rest — but any given video may have all, some, or none of those signals, so the analyzer selects one of three prompt variants based on what actually exists rather than failing or hallucinating around a missing transcript. Packaged for client handoff with an integration guide.",
-      "tags": ["Gemini API", "Python", "Multi-Modal", "Prompt Engineering", "Pipeline Design"],
-      "category": "ml",
-      "featured": false,
-      "links": {
-        "github": null,
-        "demo": null
-      }
     }
   ],
   "skills": {
