@@ -166,6 +166,8 @@ button {
   background: var(--paper);
 }
 .tb-nav button {
+  --btn-h: 36px;
+  height: var(--btn-h);
   display: flex;
   align-items: center;
   gap: 10px;
@@ -199,6 +201,32 @@ button {
 .tb-nav button:not(.is-active):hover {
   background: var(--c-lemon);
 }
+
+.tb-links {
+  justify-self: end;
+  display: flex;
+  gap: 8px;
+}
+.tb-links a {
+  box-sizing: border-box;
+  /* match the nav: its buttons' height plus the nav's 1.5px borders */
+  height: calc(36px + 3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  background: var(--paper);
+}
+.tb-links a:hover { background: var(--c-lemon); color: var(--ink); }
+.tb-links a:focus-visible { outline: 2px solid var(--c-blue); outline-offset: 2px; }
 
 .tb-label-short { display: none; }
 
@@ -1205,10 +1233,17 @@ button {
 
 @media (max-width: 880px) {
   .app { --gutter: 18px; padding-bottom: 60px; }
-  .topbar { grid-template-columns: 1fr auto; overflow: hidden; }
+  .topbar { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; overflow: hidden; }
+  .tb-nav { justify-self: center; min-width: 0; }
+  .tb-links { gap: 6px; }
+  .tb-links a { height: calc(40px + 3px); width: 38px; padding: 0; gap: 0; }
+  .tb-links .tb-icon { width: 16px; height: 16px; }
+  .tb-mark .glyph { font-size: 22px; padding: 5px 8px 6px; }
+  .tb-nav button .dot { display: none; }
+  .tb-links .tb-label-full { display: none; }
   .tb-mark .name { display: none; }
   .tb-nav { overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .tb-nav button { padding: 12px 12px; }
+  .tb-nav button { height: 40px; padding: 0 8px; gap: 7px; }
   .tb-label-full { display: none; }
   .tb-label-short { display: inline; }
   .chat-shell { margin-top: 0; }
