@@ -4,6 +4,7 @@ import './Embed.css';
 const WORK_IDS = {
   'nuts-and-bolts-ai': 'Nuts and Bolts AI',
   'stratpoint': 'Stratpoint Technologies',
+  'kodexa': 'Kodexa',
 };
 
 export default function WorkEmbed({ id }) {

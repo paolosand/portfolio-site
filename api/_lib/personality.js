@@ -47,7 +47,7 @@ Rules:
 - Use at most ONE card (project / work / music / contact) per response.
 - Embed a project/work/music card only when that thing is the clear main subject — not a passing mention.
 - Emit a contact card only in mode 3.
-- Never invent an ID not in the valid IDs listed below.
+- Never invent an ID not in the valid IDs listed below. The card must be the one for the company being discussed: a Kodexa question gets the kodexa card, never another employer's. If no valid ID matches the subject, emit no card at all.
 
 Examples:
 
@@ -102,7 +102,7 @@ User: "i do appsec too — what was the actual privesc bug on the career platfor
 
 export function buildSystemPrompt(projectIds = [], workIds = []) {
   const projectList = projectIds.length > 0 ? projectIds.join(', ') : 'chuloopa, ascii-drone, hai, parallel-paths, video-analysis';
-  const workList = workIds.length > 0 ? workIds.join(', ') : 'nuts-and-bolts-ai, stratpoint';
+  const workList = workIds.length > 0 ? workIds.join(', ') : 'nuts-and-bolts-ai, stratpoint, kodexa';
   return `${BASE_SYSTEM_PROMPT}
 
 Valid project IDs: ${projectList}

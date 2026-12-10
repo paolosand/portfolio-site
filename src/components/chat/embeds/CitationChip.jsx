@@ -4,6 +4,7 @@ import './CitationChip.css';
 const WORK_TITLES = {
   'nuts-and-bolts-ai': 'Nuts and Bolts AI',
   'stratpoint': 'Stratpoint Technologies',
+  'kodexa': 'Kodexa',
 };
 const GLYPHS = { project: '◆', work: '■', music: '♪' };
 
