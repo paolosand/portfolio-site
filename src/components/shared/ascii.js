@@ -4,35 +4,34 @@
 
 export const PROJECT_ART = {
   chuloopa: `  ┌─[ TRX ]──────────────┐
-  │ ●○●○ ●○●○ ●○●○ ●○●○ │
-  │ ▁▃▅▇▅▃▁ kick  ▇▅▃▁ │
-  │ snare ▃▅▇▅▃ hat ▃▁ │
-  └────────────────  120bpm`,
+  │ ●○●○ ●○●○ ●○●○ ●○●○  │
+  │ ▁▃▅▇▅▃▁ kick  ▇▅▃▁   │
+  │ snare ▃▅▇▅▃ hat ▃▁   │
+  └─ 120bpm ─────────────┘`,
   tabit: `  ┌─[ ♪ chords ]─────────┐
   │ ▓▓░░ ░░░░ ░░░░ ░░░░  │
   │ Am   F    C    G⋯    │
   │  key C · 120 · ▔now  │
   └─  audio → chords → ♪ ┘`,
-  'video-analysis': `  ┌─[ stream ]───────────┐
-  │ ▓▓▓▓░░░░ frame 0421  │
-  │  [ obj ] [ obj ]     │
-  │   └─tag   └─tag      │
-  └─ gemini · concurrent ─┘`,
+  'video-analysis': `  ┌─[ signals ]──────────┐
+  │ transcript  [###...] │
+  │ metadata    [######] │
+  │ frames      [......] │
+  └─ gemini → prompt B ──┘`,
   hai: `  ┌─[ IMU ]──────────────┐
-  │   o─┐                │
-  │     │ pitch ▁▃▅▇     │
+  │   o─┐ pitch ▁▃▅▇     │
   │  ─O─┴ yaw   ▇▅▃▁     │
   │     │ roll  ▃▅▃▁     │
-  └──── arduino → maxmsp ┘`,
+  └─ arduino → maxmsp ───┘`,
   'ascii-drone': `  ┌─[ HAND ]─────────────┐
-  │   .─.     ~~~        │
-  │  ( ✋ )   ▁▂▃▅▇~~~~  │
+  │   \\|/     ~~~        │
+  │  ( o )   ▁▂▃▅▇~~~~   │
   │   '─'     ~~~        │
   └─ mediapipe → tone.js ┘`,
   'parallel-paths': `  ┌─[ co-write ]─────────┐
   │ human ░░░░ + ai ▓▓▓▓ │
   │  └─ lyric  └─ sound  │
-  │   ┌─ ethics check ─┐ │
+  │   [ ethics check ]   │
   └──────────────────────┘`,
 };
 

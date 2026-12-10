@@ -561,7 +561,9 @@ button {
 
 .pc-ascii-frame {
   font-size: 10px;
-  line-height: 1.05;
+  /* JetBrains Mono's natural cell height: box-drawing sides join up and
+     block glyphs (▓ ░ ▁▃▅▇) stay inside their own row. */
+  line-height: 1.32;
   padding: 16px 16px 6px;
   color: var(--ink-mute);
   white-space: pre;
