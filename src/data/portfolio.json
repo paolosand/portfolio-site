@@ -51,7 +51,7 @@
     {
       "company": "Kodexa",
       "role": "Associate Product Manager",
-      "dates": "Jun 2022 — Mar 2023 · part-time",
+      "dates": "Jun 2022 — Mar 2023",
       "bullets": [
         "Built a Java Snowflake connector adapted from the existing S3 and Azure connectors.",
         "Trained ~150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts.",

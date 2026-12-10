@@ -389,7 +389,7 @@ Team grew from 4 to 13 engineers during tenure. Established ML best practices th
 
 ## Kodexa
 **Associate Product Manager**
-**June 2022 to March 2023 (~10 months) · part-time, remote from Manila, while finishing the last semester of the BS at University of the Philippines**
+**June 2022 to March 2023 (~10 months) · remote from Manila, while finishing the last semester of the BS at University of the Philippines**
 
 Kodexa focused on transforming unstructured data (receipts, meter readings, invoices) into structured data.
 
