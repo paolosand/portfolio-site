@@ -104,7 +104,7 @@
       "tags": ["Python", "Audio ML", "PyTorch", "FastAPI", "React", "Chrome Extension"],
       "category": "ml",
       "featured": true,
-      "links": { "github": "https://github.com/paolosand/tabIt", "demo": null }
+      "links": { "github": "https://github.com/paolosand/tabIt", "demo": "https://chromewebstore.google.com/detail/kapdioliloodbbjhomdipnmaiedieinn", "demoLabel": "try it · chrome web store" }
     },
     {
       "id": "ascii-drone",

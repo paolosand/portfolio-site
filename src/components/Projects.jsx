@@ -50,19 +50,20 @@ function ProjectCard({ p, idx, onOpen }) {
           ))}
         </div>
         <div className="pc-links" onClick={(e) => e.stopPropagation()} onKeyDown={(e) => e.stopPropagation()}>
-          {p.links.github && <a href={p.links.github} target="_blank" rel="noopener noreferrer">↗ github</a>}
-          {p.links.demo && <a href={p.links.demo} target="_blank" rel="noopener noreferrer">↗ {p.links.demoLabel || 'live demo'}</a>}
-          {p.links.paper && (
-            <a href={p.links.paper} target="_blank" rel="noopener noreferrer">↗ paper</a>
-          )}
           {openable && (
             <a
               href={`#/work/${p.id}`}
               className="pc-open"
               onClick={(e) => { e.preventDefault(); onOpen(); }}
             >
-              ↗ open case study
+              ↗ case study
             </a>
+          )}
+          {p.links.demo && <a href={p.links.demo} target="_blank" rel="noopener noreferrer">↗ {p.links.demoLabel || 'live demo'}</a>}
+          {p.links.video && <a href={p.links.video} target="_blank" rel="noopener noreferrer">↗ video</a>}
+          {p.links.github && <a href={p.links.github} target="_blank" rel="noopener noreferrer">↗ github</a>}
+          {p.links.paper && (
+            <a href={p.links.paper} target="_blank" rel="noopener noreferrer">↗ paper</a>
           )}
         </div>
       </div>
