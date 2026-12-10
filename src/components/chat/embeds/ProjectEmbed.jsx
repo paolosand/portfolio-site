@@ -36,7 +36,7 @@ export default function ProjectEmbed({ id }) {
             ? <a href={project.links.github} target="_blank" rel="noopener noreferrer">↗ github</a>
             : <span className="disabled">— private —</span>}
           {project.links.demo
-            ? <a href={project.links.demo} target="_blank" rel="noopener noreferrer">↗ live demo</a>
+            ? <a href={project.links.demo} target="_blank" rel="noopener noreferrer">↗ {project.links.demoLabel || 'live demo'}</a>
             : <span className="disabled">— no demo —</span>}
           {project.links.paper && (
             <a href={project.links.paper} target="_blank" rel="noopener noreferrer">↗ paper</a>

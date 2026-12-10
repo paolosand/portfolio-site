@@ -51,7 +51,7 @@ function ProjectCard({ p, idx, onOpen }) {
         </div>
         <div className="pc-links" onClick={(e) => e.stopPropagation()} onKeyDown={(e) => e.stopPropagation()}>
           {p.links.github && <a href={p.links.github} target="_blank" rel="noopener noreferrer">↗ github</a>}
-          {p.links.demo && <a href={p.links.demo} target="_blank" rel="noopener noreferrer">↗ live demo</a>}
+          {p.links.demo && <a href={p.links.demo} target="_blank" rel="noopener noreferrer">↗ {p.links.demoLabel || 'live demo'}</a>}
           {p.links.paper && (
             <a href={p.links.paper} target="_blank" rel="noopener noreferrer">↗ paper</a>
           )}

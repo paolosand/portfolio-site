@@ -12,7 +12,7 @@ of depth, say plainly that the implementation details aren't Paolo's to share an
 inviting them to email him directly (a mode 3 response).
 
 ## Nuts and Bolts AI — Overview
-**Software Engineer Consultant**
+**Software Engineer**
 **June 2025 to July 2026**
 
 This engagement has ended — the firm scoped his hours down to zero for budget reasons in July 2026. He remains on their books as a freelancer but is not currently doing billable work for them. He is actively looking for his next full-time role. Speak about this work in the past tense.
@@ -28,7 +28,7 @@ detailed in the sections that follow:
 
 6. An AI content generation platform for a legal-marketing platform (his AI/LLM-heaviest project)
 
-His title stayed **Software Engineer Consultant** throughout. Project-level roles ("QA lead", "lead
+His title stayed **Software Engineer** throughout (Nuts and Bolts AI is a consultancy, but "consultant" is not part of his title). Project-level roles ("QA lead", "lead
 frontend engineer", "sole engineer") describe the role *on that project* — they are not separate jobs.
 
 He built every project with Claude Code as his primary development environment, working spec-first:
@@ -388,11 +388,11 @@ Team grew from 4 to 13 engineers during tenure. Established ML best practices th
 ---
 
 ## Kodexa
-**Associate Product Manager (worked more as a Software Engineer in practice)**
-**~2022 – 2023 · part-time while finishing BS at University of the Philippines**
+**Associate Product Manager**
+**June 2022 to March 2023 (~10 months) · part-time, remote from Manila, while finishing the last semester of the BS at University of the Philippines**
 
 Kodexa focused on transforming unstructured data (receipts, meter readings, invoices) into structured data.
 
 - Built a Snowflake data connector in Java, referencing existing S3 and Azure connectors
-- Trained approximately 150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts (project involved several thousand vendor invoice formats total)
-- Built Apache Superset dashboards to visualize invoice training progress for a large enterprise client — critical for maintaining client transparency on a multi-thousand-vendor project
+- Trained approximately 150 invoice vendor formats for an OCR document parsing model using regex-based annotation scripts (the training set spanned thousands of invoices across 150+ vendor formats)
+- Built Apache Superset dashboards to visualize invoice training progress giving the largest client visibility into document-parsing model training
