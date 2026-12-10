@@ -1231,7 +1231,6 @@ button {
   .tb-nav { justify-self: center; min-width: 0; }
   .tb-links { gap: 6px; }
   .tb-links a { padding: 11px 8px; gap: 0; }
-  .tb-links .tb-arrow { display: none; }
   .tb-mark .glyph { font-size: 22px; padding: 5px 8px 6px; }
   .tb-nav button .dot { display: none; }
   .tb-links .tb-label-full { display: none; }
