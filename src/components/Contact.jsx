@@ -27,6 +27,10 @@ export default function Contact() {
               <a href={personal.github} target="_blank" rel="noopener noreferrer">github.com/paolosand</a><br />
               <a href={personal.linkedin} target="_blank" rel="noopener noreferrer">linkedin.com/in/paolosand</a>
             </div>
+            <div className="addr">
+              <span className="lbl">resume</span>
+              <a href="/Paolo_Sandejas_Resume.pdf" target="_blank" rel="noopener noreferrer">Paolo_Sandejas_Resume.pdf ↓</a>
+            </div>
             <div className="addr last">
               <span className="lbl">based in</span>
               los angeles, california
