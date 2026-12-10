@@ -61,12 +61,12 @@ test('chuloopa chapters flatten to the expected block set', async () => {
   }, {});
   assert.deepEqual(typeCounts, {
     prose: 4,
-    video: 1,
+    video: 2,
     image: 2,
     highlights: 1,
   });
   const videoIds = flat.filter((b) => b.type === 'video').map((b) => b.videoId).sort();
-  assert.deepEqual(videoIds, ['gqVEtp37bXs']);
+  assert.deepEqual(videoIds, ['gqVEtp37bXs', 'u11C-uVnAGU']);
   const imageSrcs = flat.filter((b) => b.type === 'image').map((b) => b.src).sort();
   assert.deepEqual(imageSrcs,
     ['/work/chuloopa-active.png', '/work/chuloopa-system-diagram.png'].sort());

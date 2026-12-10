@@ -11,11 +11,10 @@ export default {
       title: 'static loops are dead air',
       shape: 'poster',
       media: {
-        type: 'image',
-        src: '/work/chuloopa-active.png',
-        fullSrc: '/work/chuloopa-active.png',
-        alt: "CHULOOPA's live ChuGL interface: a glowing yellow icosahedron pulsing on the beat, with an ECHO/VAR header, a STATE: Var 2/5 readout, and a GTR | VOX indicator — polyhedron shape and color encode the current variation state",
-        caption: 'the live chugl view — polyhedron and color track the variation state',
+        type: 'video',
+        videoId: 'u11C-uVnAGU',
+        orientation: 'portrait',
+        caption: 'full system demo — voice in, drums out, variations chosen live',
       },
       blocks: [
         {
@@ -25,6 +24,13 @@ export default {
 a loop's greatest strength is also its main constraint: once recorded, it never changes. i wanted more energy in my live sets than static loops could offer — the ability to quickly throw down a drum beat with my voice and have it play back in a way that's interesting and dynamic, the way a live drummer adds fills, varies dynamics, and shifts the groove to match the moment.
 
 chuloopa (chuck-based loop operator for performance audio) is the answer: a voice-controlled drum looper that listens to the room and varies the loop in response.`,
+        },
+        {
+          type: 'image',
+          src: '/work/chuloopa-active.png',
+          fullSrc: '/work/chuloopa-active.png',
+          alt: "CHULOOPA's live ChuGL interface: a glowing yellow icosahedron pulsing on the beat, with an ECHO/VAR header, a STATE: Var 2/5 readout, and a GTR | VOX indicator — polyhedron shape and color encode the current variation state",
+          caption: 'the live chugl view — polyhedron and color track the variation state',
         },
       ],
     },
