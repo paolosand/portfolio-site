@@ -1236,6 +1236,7 @@ button {
 @media (max-width: 880px) {
   .app { --gutter: 18px; padding-bottom: 60px; }
   .topbar { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; overflow: hidden; }
+  .topbar { align-items: center; }
   .tb-nav { justify-self: center; min-width: 0; }
   .tb-links { gap: 6px; }
   .tb-links a { height: calc(40px + 3px); width: 38px; padding: 0; gap: 0; }
