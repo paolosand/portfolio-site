@@ -141,8 +141,8 @@ export default function ArtistModal({ onClose }) {
 
             <div className="artist-youtube">
               <iframe
-                src="https://www.youtube.com/embed/fhfGmehGEF0"
-                title="Paolo Sandejas — featured video"
+                src="https://www.youtube.com/embed/-UrMRHTI4uc"
+                title="Paolo Sandejas - a song about space (Official Music Video)"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
                 loading="lazy"
